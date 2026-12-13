@@ -1,0 +1,7 @@
+[
+ {"name":"Turbo Viper","body":"#fa2865","light":"#ffb344","dark":"#871b60","glass":"#8feeff","stripe":"#ffeb75","spoiler":true,"wide":1.12},
+ {"name":"Electric Fang","body":"#00d5ec","light":"#8dffff","dark":"#12609b","glass":"#a5e8ff","stripe":"#fff44d","spoiler":true,"wide":1.08},
+ {"name":"Golden Comet","body":"#ffb51c","light":"#ffe877","dark":"#b45321","glass":"#9feaff","stripe":"#fc5b43","spoiler":false,"wide":1.05},
+ {"name":"Toxic Thunder","body":"#69e846","light":"#d6ff62","dark":"#2d854a","glass":"#92ecff","stripe":"#25165c","spoiler":true,"wide":1.18},
+ {"name":"Midnight Nova","body":"#914dff","light":"#ed90ff","dark":"#43228a","glass":"#9de8ff","stripe":"#f7cb4a","spoiler":true,"wide":1.13}
+]
