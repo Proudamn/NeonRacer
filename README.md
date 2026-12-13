@@ -1,36 +1,38 @@
-# Neon Turbo Run v5 | Math Racer
+# Neon Turbo Run 2.0: 3D Math Racer
 
-Een zelfstandige retro-arcade browsergame, geschikt voor GitHub + Coolify. Geen externe JavaScript-libraries, API-sleutels of internetverbinding nodig om te spelen.
+Nieuw React + TypeScript + React Three Fiber / Three.js project. Een **3D vertical slice** van een synthwave arcade-rekenspel, ontworpen voor GitHub + Coolify.
 
-## Nieuw in v5
-- Klassiek hoofdmenu: **NEW GAME**, **HIGH SCORES**, **SETUP**.
-- Setup: meerdere bewerkingen (+, -, ×, ÷), maximum 10, 20, 30, 50, 100, 200, 500 of 1000. Instellingen worden in de browser bewaard.
-- Top 10 high scores, lokaal opgeslagen per browser.
-- Vijf verschillende low-poly 3D-geometrie-autovarianten, met carrosserie, banden, spoiler en glas. Parameters in **`models/cars.json`**. De game gebruikt een eigen lichtgewicht Canvas-softwareprojectie, geen Three.js-engine. Het is dus geen volwaardige vrij draaibare 3D-scene.
-- Palmbomen langs de weg bewegen en schalen met snelheid en afstand.
-- Originele, herhalende synthwave-soundtrack in `assets/arcade-synthwave.wav`.
+## Inhoud
+- Echte WebGL-3D-scène met perspectiefcamera, belichting, schaduwen, bloom, tropische palmbomen en een bewegende weg.
+- Een eigen **proceduraal opgebouwd 3D-sportwagenprototype**, metallic lak, spoiler, draaiende wielen en turbo-effect. **Nog geen professioneel Blender/GLB-automodel**.
+- NEW GAME / HIGH SCORES / SETUP.
+- +, -, ×, ÷; maximum 10, 20, 30, 50, 100, 200, 500 of 1000.
+- Drie antwoordpoorten: goed +250 en boost; fout verlies van snelheid en een leven. Top 10 lokaal opgeslagen.
+- Originele synthwave-audio van eerdere versie.
+- Besturing: W/↑ gas, S/↓ rem, A/D/←→ sturen, spatie turbo. Touchbediening op mobiele apparaten.
 
-## Spelen
-- Sturen: ←/→ of A/D. Gas: ↑ of W. Rem: ↓ of S. Turbo: spatie.
-- Mobiel: touchknoppen.
-- Rij door het juiste van drie antwoordpoorten. Goed: +250 punten en boost; fout: snelheidsverlies.
-- Ontwijk andere auto's; je hebt drie levens.
-- Menu-knop tijdens de race beëindigt die race zonder score op te slaan.
-- Bij delen zijn de uitkomsten gehele getallen, zonder rest.
-
-## Deployen via GitHub en Coolify
-1. Pak de ZIP uit. Upload **alle bestanden en mappen** naar de root van je GitHub-repository, inclusief `models/` en `assets/`.
+## Installatie via GitHub en Coolify
+1. Pak deze ZIP uit en upload **alle bestanden en mappen** naar de root van een GitHub-repository. Upload niet alleen de ZIP.
 2. Commit naar `main`.
-3. Coolify > je bestaande app > controleer: **Build Pack: Dockerfile**, **Dockerfile location: `/Dockerfile`**, **Ports Exposes: `80`**.
-4. Klik **Redeploy**. Als de oude versie zichtbaar blijft: force rebuild en browser hard refresh.
-5. Open je app-domein via je gebruikelijke route, bijvoorbeeld je bestaande WireGuard-verbinding.
+3. In Coolify: **Projects > Add New Resource > Public Repository** (of je GitHub App voor private repositories). Selecteer je repository en `main`.
+4. **Build Pack: Dockerfile**, **Dockerfile Location: `/Dockerfile`**, **Ports Exposes: `80`**.
+5. Configureer eventueel je domein en klik **Deploy**. De Dockerfile installeert de npm-dependencies tijdens de build. De server moet daarvoor toegang tot npm hebben.
+6. Open de Coolify-URL. Voor privégebruik kun je via je bestaande WireGuard-verbinding verbinden.
 
-## Lokaal testen
+## Lokaal ontwikkelen
+Vereist Node.js 22+ en npm.
 ```sh
-docker build -t neon-turbo-run .
-docker run --rm -p 8080:80 neon-turbo-run
+npm install
+npm run dev
+```
+Open de door Vite getoonde URL (meestal http://localhost:5173).
+
+## Docker lokaal
+```sh
+docker build -t neon-turbo-run-2 .
+docker run --rm -p 8080:80 neon-turbo-run-2
 ```
 Open http://localhost:8080.
 
-## Beperkingen
-Dit is een speelbaar prototype met eigen softwarematige 3D-projectie voor auto's en pseudo-3D voor de weg. Geen gelicentieerde Hot Wheels-merken of modellen. Geen online leaderboard. Browserinteractie moet op jouw apparaat worden geverifieerd.
+## Eerlijke status
+Dit is een **eerste 3D-engine-upgrade**, niet de definitieve grafische kwaliteit van Hot Wheels Unleashed. Het automodel is een nieuw 3D-prototype uit geometrische onderdelen. Voor echt hoogwaardige auto's moeten we een artistiek gemodelleerd, gelicenseerd GLB/glTF-model gebruiken of in Blender maken. De weg is momenteel recht en oneindig; bochten, stuntbanen, tegenstanders en echte voertuigphysics zijn nog niet geïmplementeerd. High scores zijn per browser, niet online gedeeld.
