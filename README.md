@@ -28,3 +28,6 @@ Open http://localhost:8080.
 
 ## Status
 Dit is pseudo-3D Canvas, geen volledige 3D-engine. Rekensommen en antwoorden worden dynamisch gegenereerd. Browsergameplay is niet interactief geverifieerd in deze buildomgeving.
+
+## Retro arcade soundtrack
+Originele instrumentale synthwave-loop (124 BPM, 16 maten) in `assets/arcade-synthwave.wav`. Start automatisch na Start Race, stopt bij Game Over en kan worden gedempt via Geluid. Geen externe muzieklicenties of netwerkverbinding nodig.
