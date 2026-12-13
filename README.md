@@ -28,3 +28,6 @@ Open `http://localhost:8080`.
 
 ## Status en beperkingen
 Dit is een **eerste speelbare arcadeprototype**, met Canvas 2D-perspectief (pseudo-3D), niet een volledige 3D-engine. Geen online multiplayer, echte Hot Wheels-licenties, loopings of level-editor. Audio wordt pas na interactie gestart.
+
+## Versie 2
+Vijf losse SVG-auto-assets in `assets/`, inclusief spelersauto en vier tegenstanders. Deze worden als sprites geladen, zonder externe afhankelijkheden. De weg wordt nu van ver naar dichtbij getekend. Bij deployment moet de volledige `assets/` map mee naar GitHub.
